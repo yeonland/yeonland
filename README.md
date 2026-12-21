@@ -12,14 +12,14 @@
 
 | 프로젝트 | 내용 | 기술 | 링크 |
 |---|---|---|---|
-| 한화문물연구원 리뉴얼 | 기관 홈페이지 반응형 리뉴얼 | Figma · HTML · CSS · jQuery | [사이트](https://yeonland.github.io/portfolio/project_02/index.html) |
-| 소하 | 디지털 문구 쇼핑몰 (기획·디자인·퍼블리싱, 2026 반응형 리뉴얼) | Photoshop · HTML · CSS · Sass · jQuery · Swiper.js | [사이트](https://yeonland.github.io/portfolio/project_01/index.html) |
+| 한화문물연구원 리뉴얼 | 문화재 조사기관 반응형 리뉴얼 (모바일 · 태블릿 · PC, 접근성 반영) | Figma · HTML · CSS · jQuery | [사이트](https://yeonland.github.io/portfolio/project_02/index.html) · [설명](https://yeonland.github.io/portfolio/projects/hanwha.html) |
+| 소하 | 디지털 문구 쇼핑몰 (기획·디자인·퍼블리싱, 2026 반응형 리뉴얼) | Photoshop · HTML · CSS · Sass · JavaScript(jQuery에서 전환) · Swiper.js | [사이트](https://yeonland.github.io/portfolio/project_01/index.html) · [설명](https://github.com/yeonland/portfolio/blob/main/project_01/README.md) |
 
 **직접 기획한 서비스** · 문제와 화면은 직접 정하고, 코드는 AI 코딩 도구와 함께 작성
 
 | 프로젝트 | 내용 | 기술 | 링크 |
 |---|---|---|---|
-| 근무 인수인계 | 편의점 교대 보고를 자동으로 만드는 모바일 웹, 실제 근무에서 사용 중 | HTML · CSS · JavaScript | [사이트](https://yeonland.github.io/handover/) · [코드](https://github.com/yeonland/handover) |
+| 교대노트 | 편의점 교대 보고를 자동으로 만드는 모바일 웹앱, 실제 근무에서 사용 중 | HTML · CSS · JavaScript | [사이트](https://yeonland.github.io/handover/) · [코드](https://github.com/yeonland/handover) |
 | 첫직관 | 처음 경기장에 가는 사람을 위한 직관 가이드 (예매·룰·가는 길·직관 기록), 7개 종목 | HTML · CSS · JavaScript · PWA | [사이트](https://yeonland.github.io/first-gikgwan/) · [코드](https://github.com/yeonland/first-gikgwan) |
 | 핀잇 | 디자인으로 샵을 고르고 예약 문의 메시지까지 만드는 모바일 앱 | Flutter · Dart · OpenStreetMap | [사이트](https://pinit-beta.vercel.app/) · [코드](https://github.com/yeonland/pinit-app) |
 | 땅파기전 | 공사 전 예정지 주변 문화유산 구역을 지도에서 확인하는 서비스 | React · Leaflet · Vercel Functions | [사이트](https://before-digging.vercel.app/) · [코드](https://github.com/yeonland/before-digging) |
